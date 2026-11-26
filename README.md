@@ -1,6 +1,6 @@
 # Positional Encoding in PyTorch
 
-A focused notebook explaining how positional information can be added to token representations in Transformer models.
+A focused notebook explaining how positional information is added to token representations in Transformer models.
 
 ## Notebook
 - `Positional_Encoding_Pytorch_Implemention (2).ipynb`
@@ -10,13 +10,13 @@ A focused notebook explaining how positional information can be added to token r
 - Sinusoidal positional encoding
 - Position and embedding dimensions
 - Combining positional encodings with token embeddings
-- Tensor-shape inspection in PyTorch
+- Tensor-shape inspection
 
 ## Run
-Open the notebook in Jupyter or Google Colab and install the dependencies imported in its setup cells.
+Open in Jupyter or Google Colab and install dependencies imported in setup cells.
 
 ## Scope
-A focused educational implementation. Consult the notebook for the exact equations and implementation details.
+Educational implementation. Consult the notebook for exact equations and details.
 
 ## Author
 Ali Hassan Abbas | [GitHub](https://github.com/AliHassanAbbas)
